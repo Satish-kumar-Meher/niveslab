@@ -1,0 +1,43 @@
+@import '@fontsource/fira-sans/400.css';
+@import '@fontsource/fira-sans/500.css';
+@import '@fontsource/fira-sans/600.css';
+@import '@fontsource/fira-sans/700.css';
+@import '@fontsource/fira-code/400.css';
+@import '@fontsource/fira-code/600.css';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 246 248 251; --card: 255 255 255; --muted: 238 242 247; --line: 214 222 233;
+  --fg: 15 23 42; --sub: 71 85 105; --accent: 21 128 61; --onaccent: 255 255 255;
+  --up: 21 128 61; --down: 185 28 28;
+  --s1: #2a78d6; --s2: #c2491b; --s3: #13855c; --s4: #a86f00; --s5: #6a5ad0;
+  color-scheme: light;
+}
+.dark {
+  --bg: 2 6 23; --card: 14 18 35; --muted: 26 30 47; --line: 39 49 71;
+  --fg: 248 250 252; --sub: 148 163 184; --accent: 34 197 94; --onaccent: 5 20 12;
+  --up: 74 222 128; --down: 248 113 113;
+  --s1: #3987e5; --s2: #d95926; --s3: #199e70; --s4: #c98500; --s5: #9085e9;
+  color-scheme: dark;
+}
+@layer base {
+  body { @apply bg-bg font-sans text-fg antialiased; }
+  h1 { @apply text-3xl font-semibold tracking-tight sm:text-4xl; text-wrap: balance; }
+  h2 { @apply text-lg font-semibold; }
+  :focus-visible { outline: 2px solid rgb(var(--accent)); outline-offset: 2px; }
+  button { cursor: pointer; }
+}
+@layer components {
+  .panel { @apply min-w-0 rounded-2xl border border-line bg-card p-4 sm:p-5; }
+  .input { @apply min-h-11 w-full min-w-0 rounded-lg border border-line bg-bg px-3 text-base text-fg placeholder:text-sub; }
+  .btn { @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-lg border border-line px-4 text-sm font-medium transition-colors hover:bg-muted disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-primary { @apply btn border-accent bg-accent text-onaccent hover:bg-accent/90; }
+  .num { @apply font-num tabular-nums; }
+  .tbl { @apply w-full text-sm; }
+  .tbl th { @apply whitespace-nowrap border-b border-line px-3 py-2 text-right font-medium text-sub; }
+  .tbl td { @apply whitespace-nowrap border-b border-line/60 px-3 py-2 text-right; }
+  .tbl th:first-child, .tbl td:first-child { @apply text-left; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }

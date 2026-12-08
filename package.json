@@ -1,0 +1,35 @@
+{
+  "name": "niveshlab",
+  "version": "1.0.0",
+  "description": "Mutual fund research and planning tools",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@fontsource/fira-code": "^5.3.1",
+    "@fontsource/fira-sans": "^5.3.1",
+    "@tanstack/react-query": "^5.108.6",
+    "lucide-react": "^1.88.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^7.18.7",
+    "read-excel-file": "^9.3.25",
+    "recharts": "^2.15.4"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.32",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^5",
+    "autoprefixer": "^10.7.1",
+    "postcss": "^8.5.34",
+    "tailwindcss": "^3.4.19",
+    "typescript": "^5.9.3",
+    "vite": "^7",
+    "vitest": "^5.1.2"
+  },
+  "private": true,
+  "type": "module"
+}

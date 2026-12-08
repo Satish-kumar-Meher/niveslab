@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/amfi/NAVAll.txt", "destination": "https://portal.amfiindia.com/spages/NAVAll.txt" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
